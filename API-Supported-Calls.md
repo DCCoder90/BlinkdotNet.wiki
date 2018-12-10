@@ -12,8 +12,8 @@ Below is a list of all currently known and supported api calls by BlinkdotNet.  
  - [x] SyncModules
 ## Commands
 
- - [ ] Arm 
- - [ ] Disarm
+ - [ ] ~~Arm~~
+ - [ ] ~~Disarm~~
  - [x] Command Status
  - [x] Capture Thumbnail
  - [x] Capture Clip
@@ -26,15 +26,15 @@ Below is a list of all currently known and supported api calls by BlinkdotNet.  
  - [ ] Get Paginated Videos 
  - [ ] Get Video by Id 
  - [ ] Get unwatched videos 
- - [ ] Delete all videos
+ - [ ] ~~Delete all videos~~
 
 ## Camera Information
 
  - [x] Get Camera list 
  - [x] Get Camera by ID 
  - [x] Get Camera Sensor Data
- - [ ] Arm Camera
- - [ ] Disarm Camera
+ - [ ] ~~Arm Camera~~
+ - [ ] ~~Disarm Camera~~
 
 ## Misc
 
