@@ -22,10 +22,10 @@ Below is a list of all currently known and supported api calls by BlinkdotNet.  
 
 ## Video Information
 
- - [ ] Count Videos 
- - [ ] Get Paginated Videos 
- - [ ] Get Video by Id 
- - [ ] Get unwatched videos 
+ - [x] Count Videos 
+ - [x] Get Paginated Videos 
+ - [x] Get Video by Id 
+ - [x] Get unwatched videos 
  - [ ] ~~Delete all videos~~
 
 ## Camera Information
