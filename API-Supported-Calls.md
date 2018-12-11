@@ -38,7 +38,7 @@ Below is a list of all currently known and supported api calls by BlinkdotNet.  
 
 ## Misc
 
- - [ ] Get Client Information
- - [ ] Get supported regions
- - [ ] Get system health
- - [ ] Get programs
+ - [x] Get Client Information
+ - [x] Get supported regions
+ - [x] Get system health
+ - [x] Get programs
